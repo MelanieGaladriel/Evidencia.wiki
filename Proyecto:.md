@@ -10,3 +10,6 @@ Administración: Esta es la clase principal, en esta se llaman los archivos .csv
 ### Diagrama de clases:
 ![Diagrama sin título (2)](https://github.com/MelanieGaladriel/Evidencia/assets/125153167/823f1794-f0b9-4ae5-b2ab-f05ad4f74809)
 
+### Pseudocódigo
+![Evidencia Avance 1 (1)](https://github.com/MelanieGaladriel/Evidencia/assets/125153167/1d499dee-b994-4ab0-a4d1-067af7c5cdd1)
+
