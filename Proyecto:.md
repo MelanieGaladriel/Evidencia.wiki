@@ -8,7 +8,7 @@ Cita: En la clase de doctor se encuentran las variables para poder agendar una c
 Administración: Esta es la clase principal, en esta se llaman los archivos .csv para poder guardar la información que registramos en su archivo .csv correspondiente, después se encuentran los BufferedWriter que conectan nuestros métodos con los archivos .csv, tras eso están las variables necesarias para el cómo las del usuario y contraseña, después esta un if else para iniciar sección si el usuario y la contraseña son correctos este dará acceso al programa, si esta mal pedirá al usuario que intente de nuevo, tras acceder al programa se presenta el menú con sus opciones a elegir, Dar de alta un doctor, paciente, agendar una cita o salir del programa, una ves seleccionada, se llamara el método de la opción seleccionada, los cuales como se menciono están en sus respectivas clases, para pedir los datos necesarios y guardarlos.
 
 ### Diagrama de clases:
-![Diagrama sin título (2)](https://github.com/MelanieGaladriel/Evidencia/assets/125153167/823f1794-f0b9-4ae5-b2ab-f05ad4f74809)
+![Diagrama sin título drawio (1)](https://github.com/MelanieGaladriel/Evidencia/assets/125153167/a4bd92ca-8e1e-45a0-9b25-670a3ade8774)
 
 ### Pseudocódigo
 ![Evidencia Avance 1 (1)](https://github.com/MelanieGaladriel/Evidencia/assets/125153167/1d499dee-b994-4ab0-a4d1-067af7c5cdd1)
